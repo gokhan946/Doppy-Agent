@@ -1,0 +1,13 @@
+{
+  "case": {
+    "number": "DM-108",
+    "machine": "Testbahn Nord",
+    "resolutionConfirmed": true
+  },
+  "notes": [],
+  "ocr": [
+    {
+      "text": "F09"
+    }
+  ]
+}

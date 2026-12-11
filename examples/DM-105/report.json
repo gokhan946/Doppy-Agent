@@ -1,0 +1,14 @@
+{
+  "summary": "Gespräch · [00:10] Die Anzeige zeigt B12.\nOCR · B12\nNotiz · Die Anzeige ist laut Notiz leer.",
+  "sources": [
+    "transcript",
+    "ocr",
+    "notes"
+  ],
+  "problem": "Widerspruch zwischen den Quellen. Anzeigecodes: B12",
+  "limitations": "Auszüge aus den Belegen. Die Codes allein belegen keine Ursache.",
+  "nextActions": "Abweichende Angaben mit dem Support abgleichen.",
+  "case": "DM-105",
+  "status": "completed",
+  "result": "Unbekannt. Keine bestätigte Behebung."
+}

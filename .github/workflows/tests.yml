@@ -10,3 +10,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest -v
+      - run: python3 evaluate.py

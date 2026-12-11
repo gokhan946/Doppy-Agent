@@ -1,0 +1,12 @@
+{
+  "summary": "Gespräch · [00:02] Am Bildschirm steht C19.\nGespräch · [03:00] Die Anzeige wechselt auf C25.",
+  "sources": [
+    "transcript"
+  ],
+  "problem": "Anzeigecodes: C19, C25",
+  "limitations": "Auszüge aus den Belegen. Die Codes allein belegen keine Ursache.",
+  "nextActions": "Anzeige vor Ort prüfen und Ergebnis dokumentieren.",
+  "case": "DM-106",
+  "status": "completed",
+  "result": "Unbekannt. Keine bestätigte Behebung."
+}

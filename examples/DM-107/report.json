@@ -1,0 +1,13 @@
+{
+  "summary": "Gespräch · [00:12] Auf dem Display blinkt D08.\nNotiz · Erneute Prüfung vereinbart.",
+  "sources": [
+    "transcript",
+    "notes"
+  ],
+  "problem": "Anzeigecodes: D08",
+  "limitations": "Auszüge aus den Belegen. Die Codes allein belegen keine Ursache.",
+  "nextActions": "Anzeige vor Ort prüfen und Ergebnis dokumentieren.",
+  "case": "DM-107",
+  "status": "completed",
+  "result": "Unbekannt. Keine bestätigte Behebung."
+}

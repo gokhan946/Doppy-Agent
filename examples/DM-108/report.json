@@ -1,0 +1,13 @@
+{
+  "summary": "Gespräch · [00:03] Anzeige F09.\nGespräch · [00:30] Die Anzeige ist wieder normal.\nOCR · F09",
+  "sources": [
+    "transcript",
+    "ocr"
+  ],
+  "problem": "Anzeigecodes: F09",
+  "limitations": "Auszüge aus den Belegen. Die Codes allein belegen keine Ursache.",
+  "nextActions": "Bestätigten Verlauf in der Fallakte festhalten.",
+  "case": "DM-108",
+  "status": "completed",
+  "result": "Behebung vom Support bestätigt."
+}

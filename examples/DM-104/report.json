@@ -1,0 +1,12 @@
+{
+  "summary": "OCR · A42",
+  "sources": [
+    "ocr"
+  ],
+  "problem": "Anzeigecodes: A42",
+  "limitations": "Auszüge aus den Belegen. Die Codes allein belegen keine Ursache.",
+  "nextActions": "Anzeige vor Ort prüfen und Ergebnis dokumentieren.",
+  "case": "DM-104",
+  "status": "completed",
+  "result": "Unbekannt. Keine bestätigte Behebung."
+}

@@ -1,0 +1,16 @@
+{
+  "case": {
+    "number": "DM-105",
+    "machine": "Testbahn Nord"
+  },
+  "notes": [
+    {
+      "text": "Die Anzeige ist laut Notiz leer."
+    }
+  ],
+  "ocr": [
+    {
+      "text": "B12"
+    }
+  ]
+}
