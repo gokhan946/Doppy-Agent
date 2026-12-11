@@ -1,0 +1,5 @@
+{"utc": "2026-12-11T23:04:59.887270+00:00", "case": "DM-101", "step": 1, "tool": "read_case", "result": {"available": ["transcript", "ocr", "notes"]}, "status": "continue", "adapter": "stdio"}
+{"utc": "2026-12-11T23:05:03.286934+00:00", "case": "DM-101", "step": 2, "tool": "read_source", "result": {"source": "transcript", "truncated": false, "characters": 105}, "status": "continue", "adapter": "stdio"}
+{"utc": "2026-12-11T23:05:07.982945+00:00", "case": "DM-101", "step": 3, "tool": "read_source", "result": {"source": "ocr", "truncated": false, "characters": 3}, "status": "continue", "adapter": "stdio"}
+{"utc": "2026-12-11T23:05:13.923379+00:00", "case": "DM-101", "step": 4, "tool": "read_source", "result": {"source": "notes", "truncated": false, "characters": 43}, "status": "continue", "adapter": "stdio"}
+{"utc": "2026-12-11T23:05:19.128612+00:00", "case": "DM-101", "step": 5, "tool": "save_report", "result": {"status": "saved", "sha256": "baf17bb3baebbefe94dd4c47625af67da8cbdec57fd10e4f0b5d2da2913302ca"}, "status": "saved", "adapter": "stdio"}

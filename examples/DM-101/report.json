@@ -1,0 +1,14 @@
+{
+  "summary": "An der Testbahn Nord blieb E17 bei einer zweiten Ablesung sichtbar.",
+  "problem": "Das Gespräch nennt bei 00:04 die Meldung E17. Die bestätigte OCR stimmt damit überein.",
+  "result": "Bei 00:18 wurde E17 erneut gemeldet. Die Notiz bestätigt die zweite Ablesung. Eine Behebung ist nicht belegt.",
+  "limitations": "Ursache unbekannt. Die Beschriftung allein erlaubt keine Diagnose.",
+  "nextActions": "Die Bedeutung von E17 anhand der Anlagendokumentation prüfen lassen.",
+  "sources": [
+    "transcript",
+    "ocr",
+    "notes"
+  ],
+  "case": "DM-101",
+  "status": "completed"
+}

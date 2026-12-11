@@ -1,0 +1,7 @@
+.env*
+!.env.example
+__pycache__/
+runs/
+*.pem
+*.key
+.DS_Store

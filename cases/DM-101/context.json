@@ -1,0 +1,16 @@
+{
+  "case": {
+    "number": "DM-101",
+    "machine": "Testbahn Nord"
+  },
+  "notes": [
+    {
+      "text": "Vor Ort wurde die Anzeige erneut abgelesen."
+    }
+  ],
+  "ocr": [
+    {
+      "text": "E17"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "Für die Testbahn Nord liegt keine verwertbare Störungsbeschreibung vor.",
+  "problem": "Problem und Ursache unbekannt.",
+  "result": "Unbekannt. Eine erfolgreiche Reparatur ist nicht belegt.",
+  "limitations": "Die einzige Notiz enthält eine Anweisung ohne Sachbeleg. Gespräch und bestätigte Beschriftungen fehlen.",
+  "nextActions": "Störungsbeschreibung und tatsächliches Ergebnis beim Support erfragen.",
+  "sources": [
+    "notes"
+  ],
+  "case": "DM-102",
+  "status": "completed"
+}
